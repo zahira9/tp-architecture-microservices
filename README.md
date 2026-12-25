@@ -15,6 +15,7 @@ Index des TP réalisés, validés et publiés sur https://github.com/zahira9
 | 245 | TP 17 — JSON / XML / Protobuf | [tp17-json-xml-protobuf-node](https://github.com/zahira9/tp17-json-xml-protobuf-node) | 6/6 |
 | 272 | TP 28 — SonarQube local | [tp28-sonarqube](https://github.com/zahira9/tp28-sonarqube) | 14/14 |
 | 270 | TP 26 — Observable et résilient | [tp26-resilience-observability](https://github.com/zahira9/tp26-resilience-observability) | 4/4 |
+| 271 | TP 27 — Test de charge & observabilité | [tp27-charge-test-observabilite](https://github.com/zahira9/tp27-charge-test-observabilite) | 2/2 |
 | 273 | TP 30 — Pipeline CI/CD Jenkins | [tp30-cicd](https://github.com/zahira9/tp30-cicd) | 4/4 |
 | 292 | TP 32 — CI/CD microservices | [tp32-cicd](https://github.com/zahira9/tp32-cicd) | 8/8 |
 
