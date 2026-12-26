@@ -5,6 +5,14 @@ Index des TP realises, executes et publies sur https://github.com/zahira9
 | Lab | TP | Depot | Validation |
 |---|---|---|---|
 | 31 | TP 1 - Reflexion / plugins jar | [tp1-reflexion-dynamique-microservices](https://github.com/zahira9/tp1-reflexion-dynamique-microservices) | 6/6 |
+| 152 | TP 2 - Spring IoC | [tp2-spring-ioc](https://github.com/zahira9/tp2-spring-ioc) | 10/10 |
+| 155 | TP 3 - Spring IoC et OCP | [tp3-spring-ocp](https://github.com/zahira9/tp3-spring-ocp) | 10/10 |
+| 153 | TP 4 - Hibernate et persistance | [tp4-hibernate](https://github.com/zahira9/tp4-hibernate) | 12/12 |
+| 154 | TP 5 - Integration Spring et Hibernate | [tp5-spring-hibernate](https://github.com/zahira9/tp5-spring-hibernate) | 9/9 |
+| 164 | TP 10 - Client REST Android Retrofit | [tp10-retrofit-android](https://github.com/zahira9/tp10-retrofit-android) | 13/13 + APK |
+| 177 | TP 18 - Service gRPC | [tp18-grpc](https://github.com/zahira9/tp18-grpc) | 9/9 + reseau |
+| 250 | TP 24 - Conteneurisation Spring + Angular | [tp24-docker-spring-angular](https://github.com/zahira9/tp24-docker-spring-angular) | 5/5 + e2e |
+| 293 | TP 31 - RabbitMQ + MySQL | [tp31-rabbitmq-mysql](https://github.com/zahira9/tp31-rabbitmq-mysql) | 4/4 + e2e |
 | 157 | TP 6 - Spring Boot et Swagger | [tp6-swagger](https://github.com/zahira9/tp6-swagger) | 6/6 |
 | 161 | TP 7 - JAX-RS / Jersey | [tp7-jersey](https://github.com/zahira9/tp7-jersey) | 7/7 |
 | 162 | TP 8 - Spring @RestController | [tp8-restcontroller](https://github.com/zahira9/tp8-restcontroller) | 6/6 |
@@ -34,4 +42,6 @@ Index des TP realises, executes et publies sur https://github.com/zahira9
 
 Chaque depot contient un README avec captures d ecran, un rapport detaille dans docs/, le code source et les tests.
 
-TP deja couverts par des depots anterieurs : TP 2, 3, 4, 5 (IoC, Hibernate), TP 18 (gRPC), TP 31 (RabbitMQ + MySQL).
+Les 8 TP ajoutes (2, 3, 4, 5, 10, 18, 24, 31) ont chacun leur depot dedie avec tests executes.
+
+Labs sans TP (evaluation et TP non publies) : 160 Evaluation.
