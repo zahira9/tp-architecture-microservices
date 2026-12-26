@@ -2,8 +2,9 @@
 
 Index des TP realises, executes et publies sur https://github.com/zahira9
 
-| Lab | TP | Depot | Tests |
+| Lab | TP | Depot | Validation |
 |---|---|---|---|
+| 31 | TP 1 - Reflexion / plugins jar | [tp1-reflexion-dynamique-microservices](https://github.com/zahira9/tp1-reflexion-dynamique-microservices) | 6/6 |
 | 157 | TP 6 - Spring Boot et Swagger | [tp6-swagger](https://github.com/zahira9/tp6-swagger) | 6/6 |
 | 161 | TP 7 - JAX-RS / Jersey | [tp7-jersey](https://github.com/zahira9/tp7-jersey) | 7/7 |
 | 162 | TP 8 - Spring @RestController | [tp8-restcontroller](https://github.com/zahira9/tp8-restcontroller) | 6/6 |
@@ -15,10 +16,22 @@ Index des TP realises, executes et publies sur https://github.com/zahira9
 | 168 | TP 15 - GraphQL Spring Boot | [tp15-graphql](https://github.com/zahira9/tp15-graphql) | 6/6 |
 | 176 | TP 16 - React et Apollo Client | [tp16-react-graphql-apollo](https://github.com/zahira9/tp16-react-graphql-apollo) | 4/4 |
 | 245 | TP 17 - JSON / XML / Protobuf | [tp17-json-xml-protobuf-node](https://github.com/zahira9/tp17-json-xml-protobuf-node) | 6/6 |
+| 235 | TP 19 - Eureka / Gateway / Feign | [tp19-spring-cloud-eureka-gateway-feign](https://github.com/zahira9/tp19-spring-cloud-eureka-gateway-feign) | LB 5/5 |
+| 247 | TP 20 - RestTemplate | [tp20-21-resttemplate-webclient](https://github.com/zahira9/tp20-21-resttemplate-webclient) | e2e |
+| 261 | TP 21 - WebClient | [tp20-21-resttemplate-webclient](https://github.com/zahira9/tp20-21-resttemplate-webclient) | gain x6 |
+| 269 | TP 23 - Migration Eureka -> Consul | [tp23-migration-eureka-consul](https://github.com/zahira9/tp23-migration-eureka-consul) | e2e |
+| 254 | TP 25 - Docker + Consul | [tp25-docker-consul-decouverte](https://github.com/zahira9/tp25-docker-consul-decouverte) | LB 5/5 |
 | 270 | TP 26 - Observable et resilient | [tp26-resilience-observability](https://github.com/zahira9/tp26-resilience-observability) | 4/4 |
 | 271 | TP 27 - Test de charge et observabilite | [tp27-charge-test-observabilite](https://github.com/zahira9/tp27-charge-test-observabilite) | 2/2 |
 | 272 | TP 28 - SonarQube local | [tp28-sonarqube](https://github.com/zahira9/tp28-sonarqube) | 14/14 |
+| 279 | TP 29 - RabbitMQ exchanges | [tp29-rabbitmq-exchange-queue-binding](https://github.com/zahira9/tp29-rabbitmq-exchange-queue-binding) | routage 4/2/6/1 |
 | 273 | TP 30 - Pipeline CI/CD Jenkins | [tp30-cicd](https://github.com/zahira9/tp30-cicd) | 4/4 |
 | 292 | TP 32 - CI/CD microservices | [tp32-cicd](https://github.com/zahira9/tp32-cicd) | 8/8 |
+| 280 | TP 33 - Kubernetes | [tp33-kubernetes-springboot](https://github.com/zahira9/tp33-kubernetes-springboot) | 7/7 manifests |
+| 204 | Etude de cas - Benchmark REST | [etudes-de-cas-benchmark-scalabilite](https://github.com/zahira9/etudes-de-cas-benchmark-scalabilite) | 2 passages |
+| 182 | Etude de cas - Scalabilite hotel | [etudes-de-cas-benchmark-scalabilite](https://github.com/zahira9/etudes-de-cas-benchmark-scalabilite) | analyse |
+| 262 | Etude de cas - Clients synchrones | [etude-cas-262-clients-synchrones](https://github.com/zahira9/etude-cas-262-clients-synchrones) | mesures |
 
-Chaque depot contient : README avec captures d ecran, rapport detaille dans docs/, code source et tests.
+Chaque depot contient un README avec captures d ecran, un rapport detaille dans docs/, le code source et les tests.
+
+TP deja couverts par des depots anterieurs : TP 2, 3, 4, 5 (IoC, Hibernate), TP 18 (gRPC), TP 31 (RabbitMQ + MySQL).
